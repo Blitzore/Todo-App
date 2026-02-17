@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Advanced</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>To-Do List 📋</h1>
+        <div class="input-area">
+            <input type="text" id="input-box" placeholder="Mau ngapain hari ini?">
+            <button id="tombol-tambah">Tambah</button>
+        </div>
+        <div class="filter-area">
+            <select name="todos" id="filter-todo">
+                <option value="all">Semua</option>
+                <option value="completed">Selesai</option>
+                <option value="uncompleted">Belum</option>
+            </select>
+        </div>
+        <ul id="list-container"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
